@@ -26,7 +26,7 @@
 ### Sobre mim
 - Apaixonado por desenvolvimento web e resolução de problemas;
 - Focado em evoluir em desenvolvimento web, automações e inteligência artificial;
-- Buscando a primeira oportunidade na área de tecnologia.
+- Desenvolvendo projetos web e automações, com foco em APIs, integrações e sistemas úteis para o dia a dia.
 
 ### Objetivo atual
 - Construir projetos completos com foco em front-end moderno e back-end sólido;
@@ -38,6 +38,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
@@ -45,6 +46,11 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+#### Banco de dados e infraestrutura
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 #### Ferramentas e estudo contínuo
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -56,12 +62,12 @@
 
 | Projeto | Resumo | Tecnologias |
 |---|---|---|
+| **FinancasPro** | Sistema de finanças pessoais em uso real, com contas, transações, cartões e faturas, resumo mensal e API REST autenticada integrada a assistente externo. | API REST, autenticação Bearer, Vercel |
 | [n8n - Monitoramento OSINT](https://github.com/weberfern/n8n-ia-generativa) | Workflow que coleta notícias sobre segurança no Ceará, remove duplicidades, usa Google Gemini para triagem e envia alertas pelo Telegram. | n8n, Python, PostgreSQL, Supabase, Gemini |
-| [Pipeline DevSecOps](https://github.com/weberfern/integracao-sistemas-devsecops) | Esteira segura para uma API FastOrder, com testes, Feature Flags, análise de segredos, SAST, SCA e inspeção de imagem Docker. | Python, Flask, GitHub Actions, Docker |
 | [Feira Conectada - MVP](https://github.com/weberfern/projeto-integrado-iii-mvp) | Aplicação web funcional para conectar feiras, visitantes, produtores e produtos, construída a partir de protótipo e arquitetura anteriores. | React, Vite, JavaScript |
-| [Feira Conectada - Integração Contínua](https://github.com/weberfern/Projeto-Integrado-IV) | Landing page com pipeline de CI no GitHub Actions para validar HTML, arquivos essenciais e alterações enviadas por push ou pull request. | HTML, CSS, JavaScript, GitHub Actions |
-| [Pipeline Docker CI](https://github.com/weberfern/integracao-sistemas-docker-ci-cd) | Estudo guiado de integração contínua com API Python, testes automatizados, conteinerização Docker e análise de qualidade em pipeline. | Python, Docker, GitHub Actions |
+| [Pipeline DevSecOps](https://github.com/weberfern/integracao-sistemas-devsecops) | Esteira segura para uma API FastOrder, com testes, Feature Flags, análise de segredos, SAST, SCA e inspeção de imagem Docker. | Python, Flask, GitHub Actions, Docker |
 | [Automação de testes Cypress](https://github.com/weberfern/Bootcamp-Avanti-Atlantico-Quality-Assurance) | Projeto final de Quality Assurance com testes automatizados end-to-end e foco em validação de comportamento de aplicações web. | JavaScript, Cypress |
+| [Geração Tech - Projeto Final](https://github.com/weberfern/projeto-final-gtech-frontend) | Front-end e back-end do projeto final do bootcamp Geração Tech, aplicação full-stack completa. | JavaScript, React, Node.js |
 
 <details>
 <summary>Todos os projetos, do mais recente ao mais antigo</summary>
