@@ -62,7 +62,7 @@
 
 | Projeto | Resumo | Tecnologias |
 |---|---|---|
-| **FinancasPro** | Sistema de finanças pessoais em uso real, com contas, transações, cartões e faturas, resumo mensal e API REST autenticada integrada a assistente externo. | API REST, autenticação Bearer, Vercel |
+| [FinancasPro](https://github.com/weberfern/FinancasPro) | Sistema de finanças pessoais em uso real, com contas, transações, cartões e faturas, resumo mensal e API REST autenticada integrada a assistente externo. | API REST, autenticação Bearer, Vercel |
 | [n8n - Monitoramento OSINT](https://github.com/weberfern/n8n-ia-generativa) | Workflow que coleta notícias sobre segurança no Ceará, remove duplicidades, usa Google Gemini para triagem e envia alertas pelo Telegram. | n8n, Python, PostgreSQL, Supabase, Gemini |
 | [Feira Conectada - MVP](https://github.com/weberfern/projeto-integrado-iii-mvp) | Aplicação web funcional para conectar feiras, visitantes, produtores e produtos, construída a partir de protótipo e arquitetura anteriores. | React, Vite, JavaScript |
 | [Pipeline DevSecOps](https://github.com/weberfern/integracao-sistemas-devsecops) | Esteira segura para uma API FastOrder, com testes, Feature Flags, análise de segredos, SAST, SCA e inspeção de imagem Docker. | Python, Flask, GitHub Actions, Docker |
