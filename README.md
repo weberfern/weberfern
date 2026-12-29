@@ -112,8 +112,8 @@
 
 ### Estatísticas
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=weberfern&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=weberfern&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=weberfern&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=weberfern&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160" alt="Top languages" />
 </div>
 
 <br clear="both">
